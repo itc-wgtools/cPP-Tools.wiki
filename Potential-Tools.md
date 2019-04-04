@@ -6,7 +6,6 @@ This page is a list of potential tools that are under consideration for recommen
 - [GitHub](https://github.com)
 - [AsciiDoc](https://asciidoctor.org/docs/asciidoc-writers-guide/)
 - [Pandoc](https://pandoc.org/)
-- [Mermaid](https://mermaidjs.github.io/)
 - [Ditaa](http://ditaa.sourceforge.net/)
 - [Asciidocfx](https://asciidocfx.com/)
 - [Doodle](https://doodle.com/)
