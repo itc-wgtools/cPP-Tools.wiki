@@ -7,3 +7,5 @@ Currently, the first meeting minutes are online. For future, also other relevant
 [Tools for Review](https://github.com/itc-wgtools/cPP-Tools/wiki/Potential-Tools)
 
 [Meeting Minute List](https://github.com/itc-wgtools/cPP-Tools/wiki/Meeting-Minute-List)
+
+[Future Investigations](https://github.com/itc-wgtools/cPP-Tools/wiki/Future-Investigations)
