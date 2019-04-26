@@ -16,5 +16,5 @@ This page is a list of potential tools that are under consideration for recommen
   - [SurveyMonkey](https://www.surveymonkey.com)
   - [Google Forms](https://www.google.com/forms/about/) - requires Google account, but dumps to spreadsheet for long term
   - [Easypolls](https://www.easypolls.net/)
- - Calendar (to show meeting times, etc)
+- Calendar (to show meeting times, etc)
   - Google Calendar?
