@@ -1,10 +1,10 @@
 The purpose of this page is to track the documents that are needed for an iTC and their template completion status.
 
-# Administrator Templates
+# Administrator Guides
  - [ ] Admin Setup Guide
  - [ ] Admin Tools Usage
 
-# User Templates
+# User Guides
  - [ ] Basic User Guide
  - [ ] Advanced User Guide
 
