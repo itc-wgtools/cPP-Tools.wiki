@@ -7,6 +7,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
 # User Guides
  - [ ] Basic User Guide
  - [ ] Advanced User Guide
+ - [ ] Basic AsciiDoc Format Guide (this will be in the templates, so isn't clear if separate doc is needed)
 
 # cPP Templates
  - [ ] cPP Template
