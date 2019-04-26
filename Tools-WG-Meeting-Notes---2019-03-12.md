@@ -24,7 +24,7 @@ Mar. 12, 11:00am EDT via conference call
 * Both shared that their process documents for the NIT and MINT are currently in OnlyOffice
   * These would be used to create templates for other iTCs that could be used to formalize processes of updates and decisions regarding the groups
 * Brian provided a look at how the Biometrics iTC is using github for managing the creation of the cPP and SD
-* Brian suggested after the discussions that he would look into creating a new GirHub project for the group and move files there as well as to work on the templates and such
+* Brian suggested after the discussions that he would look into creating a new GitHub project for the group and move files there as well as to work on the templates and such
   * Part of the idea was to provide an example as well as to “eat your own dog food”
 
 The next call will be focused on planning for an agenda at the CCUF.
