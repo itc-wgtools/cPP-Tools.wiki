@@ -2,12 +2,17 @@ The purpose of this page is to track the documents that are needed for an iTC an
 
 # Administrator Guides
  - [ ] Admin Setup Guide
+   - Setup of all tools (GitHub, AsciiDoctor, etc.) needed to run all aspects covered here
  - [ ] Admin Tools Usage
+   - How to do things like publish documents, generate "final" copies
 
 # User Guides
  - [ ] Basic User Guide
+   - For users that "live in the browser", not major editors (who are expected to work offline)
+   - Will cover an overview of how this is to work (as opposed to a more traditional document management system like SharePoint)
  - [ ] Advanced User Guide
- - [ ] Basic AsciiDoc Format Guide (this will be in the templates, so isn't clear if separate doc is needed)
+   - Will cover offline tools like GitHub Desktop and local editors
+ - [ ] Basic AsciiDoc Format Guide
 
 # cPP Templates
  - [ ] cPP Template
@@ -16,10 +21,14 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [ ] Supporting Document Template
 
 # iTC Templates
+ - [ ] CC Portal Page
+ - [ ] CC Portal iTC Status table
+ - [ ] CC Portal Invitation Letter
+ - [ ] iTC Work Plan (wonder if this could be GitHub Projects instead?)
  - [ ] ESR Template
  - [ ] ToR Template
+ - [ ] GitHub Readme template (with links to PDF, status, etc)
  - [ ] Interpretation Team Template
  - [ ] Maintenance Process Template
  - [ ] Interpretation Team Issue Submission Form Template
  - [ ] Interpretation Team Issue Response Template
- - [ ] GitHub Readme template (with links to PDF, status, etc)
