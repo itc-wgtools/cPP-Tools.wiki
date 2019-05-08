@@ -20,4 +20,5 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [ ] ToR Template
  - [ ] Interpretation Team Template
  - [ ] Maintenance Process Template
- - [ ] Interpretation Team Issue Form Template
+ - [ ] Interpretation Team Issue Submission Form Template
+ - [ ] Interpretation Team Issue Response Template
