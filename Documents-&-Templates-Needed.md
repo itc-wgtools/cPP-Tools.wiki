@@ -15,10 +15,10 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [ ] Basic AsciiDoc Format Guide
 
 # cPP Templates
- - [ ] cPP Template
- - [ ] cPP-Module Template
- - [ ] cPP Configuration Template
- - [ ] Supporting Document Template
+ - [X] cPP Template
+ - [X] cPP-Module Template
+ - [X] cPP Configuration Template
+ - [X] Supporting Document Template
 
 # iTC Templates
  - [ ] CC Portal Page
