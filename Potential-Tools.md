@@ -18,3 +18,4 @@ This page is a list of potential tools that are under consideration for recommen
   - [Easypolls](https://www.easypolls.net/)
 - Calendar (to show meeting times, etc)
   - Google Calendar?
+  - [Local Calendar](https://localendar.com/calendar/home)
