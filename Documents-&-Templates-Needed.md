@@ -12,7 +12,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
    - Will cover an overview of how this is to work (as opposed to a more traditional document management system like SharePoint)
  - [ ] Advanced User Guide
    - Will cover offline tools like GitHub Desktop and local editors
- - [X] Basic AsciiDoc Format Guide
+ - [X] Basic Asciidoctor Format Guide
 
 # cPP Templates
  - [X] cPP Template
