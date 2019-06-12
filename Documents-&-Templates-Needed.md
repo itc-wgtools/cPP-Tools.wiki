@@ -1,7 +1,7 @@
 The purpose of this page is to track the documents that are needed for an iTC and their template completion status.
 
 # Administrator Guides
- - [ ] Admin Setup Guide
+ - [ ] Admin Setup Guide (Sean - GitHub)
    - Setup of all tools (GitHub, AsciiDoctor, etc.) needed to run all aspects covered here
  - [ ] Admin Tools Usage
    - How to do things like publish documents, generate "final" copies
@@ -12,7 +12,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
    - Will cover an overview of how this is to work (as opposed to a more traditional document management system like SharePoint)
  - [ ] Advanced User Guide
    - Will cover offline tools like GitHub Desktop and local editors
- - [ ] Basic AsciiDoc Format Guide
+ - [X] Basic AsciiDoc Format Guide
 
 # cPP Templates
  - [X] cPP Template
@@ -21,7 +21,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [X] Supporting Document Template
 
 # iTC Templates
- - [ ] CC Portal Page
+ - [ ] CC Portal Page (Fiona)
  - [ ] CC Portal iTC Status table
  - [ ] CC Portal Invitation Letter
  - [ ] iTC Work Plan (wonder if this could be GitHub Projects instead?)
