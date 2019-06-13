@@ -22,7 +22,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
 
 # iTC Templates
  - [ ] CC Portal Page (Fiona)
- - [ ] CC Portal iTC Status table
+ - [ ] CC Portal iTC Status table (Fiona)
  - [ ] CC Portal Invitation Letter
  - [ ] iTC Work Plan (wonder if this could be GitHub Projects instead?)
  - [ ] ESR Template
