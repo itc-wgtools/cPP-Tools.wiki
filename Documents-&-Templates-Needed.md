@@ -16,7 +16,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
 
 # cPP Templates
  - [X] cPP Template
- - [X] cPP-Module Template
+ - [X] PP-Module Template
  - [X] cPP Configuration Template
  - [X] Supporting Document Template
 
