@@ -10,3 +10,4 @@ This is a collection of things that have been found that may be of interest for 
 - [watermarking](https://rmannibucau.metawerx.net/post/asciidoctor-pdf-watermark-except-on-title-page)
 - [admonition font customization](https://github.com/asciidoctor/asciidoctor-pdf/issues/121)
 - [Awesome fonts use](https://fontawesome.com/cheatsheet?from=io)
+- [separate numbering for forward before TOC](https://github.com/itc-wgtools/cPP-Tools/issues/6)
