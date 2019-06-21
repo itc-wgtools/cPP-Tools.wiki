@@ -7,7 +7,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
    - How to do things like publish documents, generate "final" copies
 
 # User Guides
- - [ ] Basic User Guide
+ - [X] Basic User Guide
    - For users that "live in the browser", not major editors (who are expected to work offline)
    - Will cover an overview of how this is to work (as opposed to a more traditional document management system like SharePoint)
  - [ ] Advanced User Guide
@@ -21,8 +21,8 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [X] Supporting Document Template
 
 # iTC Templates
- - [ ] CC Portal Page (Fiona)
- - [ ] CC Portal iTC Status table (Fiona)
+ - [X] CC Portal Page (Fiona)
+ - [X] CC Portal iTC Status table (Fiona)
  - [ ] CC Portal Invitation Letter
  - [ ] iTC Work Plan (wonder if this could be GitHub Projects instead?)
  - [ ] ESR Template
