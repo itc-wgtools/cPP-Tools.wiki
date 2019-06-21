@@ -28,7 +28,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [ ] ESR Template
  - [ ] ToR Template
  - [ ] GitHub Readme template (with links to PDF, status, etc)
- - [ ] Public Review Announcement
+ - [X] Public Review Announcement
  - [X] Public Review Comment Template
  - [ ] Interpretation Team Template
  - [ ] Maintenance Process Template
