@@ -7,6 +7,7 @@ This page is a list of potential tools that are under consideration for recommen
 - [Asciidoctor](https://asciidoctor.org/docs/asciidoc-writers-guide/)
 - [Pandoc](https://pandoc.org/)
 - [Ditaa](http://ditaa.sourceforge.net/)
+  - [JavE](http://www.jave.de/) (this makes creating ASCII art easier)
 - [Asciidocfx](https://asciidocfx.com/)
 - [Doodle](https://doodle.com/)
 - [Causeway](http://www.causewaynow.com/)
