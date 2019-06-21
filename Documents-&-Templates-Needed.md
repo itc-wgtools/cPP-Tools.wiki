@@ -30,9 +30,9 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [ ] GitHub Readme template (with links to PDF, status, etc)
  - [X] Public Review Announcement
  - [X] Public Review Comment Template
- - [ ] Interpretation Team Template
- - [ ] Maintenance Process Template
- - [ ] Interpretation Team Issue Submission Form Template
- - [ ] Interpretation Team Issue Response Template
- - [ ] Establishing iTCs
- - [ ] iTC rules for "allowed-with" other PPs
+ - [ ] Interpretation Team Template (Phase 2)
+ - [ ] Maintenance Process Template (Phase 2)
+ - [ ] Interpretation Team Issue Submission Form Template (Phase 2)
+ - [ ] Interpretation Team Issue Response Template (Phase 2)
+ - [ ] Establishing iTCs (Phase 2)
+ - [ ] iTC rules for "allowed-with" other PPs (Phase 2)
