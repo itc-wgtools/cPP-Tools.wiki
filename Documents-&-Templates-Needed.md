@@ -5,6 +5,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
    - Setup of all tools (GitHub, AsciiDoctor, etc.) needed to run all aspects covered here
  - [ ] Admin Tools Usage
    - How to do things like publish documents, generate "final" copies
+   - How to setup and use github.io for public-facing site
 
 # User Guides
  - [X] Basic User Guide
@@ -26,10 +27,11 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [X] CC Portal Invitation Letter
  - [X] iTC Work Plan (wonder if this could be GitHub Projects instead?)
  - [X] ESR Template
- - [ ] ToR Template
+ - [X] ToR Template
  - [ ] GitHub Readme template (with links to PDF, status, etc) (Phase 2)
  - [X] Public Review Announcement
  - [X] Public Review Comment Template
+ - [ ] Template for using github.io site for publishing info (Phase 2)
  - [ ] Interpretation Team Template (Phase 2)
  - [ ] Maintenance Process Template (Phase 2)
  - [ ] Interpretation Team Issue Submission Form Template (Phase 2)
