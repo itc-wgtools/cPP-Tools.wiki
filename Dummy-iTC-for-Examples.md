@@ -6,6 +6,7 @@ To that end, here is the list of items that will be used for examples (more may 
 - Long name: Coffee Maker iTC
 - Short name: CM-iTC
 - URL (for work): https://github.com/coffeemaker/
+- URL (for publication): https://coffeemaker.github.io/
 - iTC email address: cm-itc-mailing-list@gmail.com
 - iTC Chair: Johann Sebastian Bach
 - iTC Project Manager: Ludwig Van Beethoven
