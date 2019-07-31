@@ -10,7 +10,7 @@ To that end, here is the list of items that will be used for examples (more may 
 - iTC email address: cm-itc-mailing-list@gmail.com
 - iTC Chair: Johann Sebastian Bach
 - iTC Project Manager: Ludwig Van Beethoven
-- Dates: use <DATE>
+- Dates: use "DATE" surrounded by <>
 
 
 ## Removed references
