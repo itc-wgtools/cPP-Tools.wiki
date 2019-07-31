@@ -11,4 +11,4 @@ This is a collection of things that have been found that may be of interest for 
 - [admonition font customization](https://github.com/asciidoctor/asciidoctor-pdf/issues/121)
 - [Awesome fonts use](https://fontawesome.com/cheatsheet?from=io)
 - [separate numbering for forward before TOC](https://github.com/itc-wgtools/cPP-Tools/issues/6)
-- [custom admonitions to mark things to be removed from templates](https://github.com/asciidoctor/asciidoctor-extensions-lab/issues/9)
+- [custom admonitions to mark things to be removed from templates](https://github.com/asciidoctor/asciidoctor-extensions-lab/issues/9) and [here](https://github.com/asciidoctor/asciidoctor-extensions-lab)
