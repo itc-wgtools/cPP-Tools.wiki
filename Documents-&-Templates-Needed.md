@@ -22,6 +22,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [X] Supporting Document Template
 
 # iTC Templates
+ - [ ] Description document for all templates (quick overview guide for everything)
  - [X] CC Portal Page (Fiona)
  - [X] CC Portal iTC Status table (Fiona)
  - [X] CC Portal Invitation Letter
