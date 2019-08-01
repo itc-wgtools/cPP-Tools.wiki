@@ -39,3 +39,4 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [ ] Interpretation Team Issue Response Template (Phase 2)
  - [ ] Establishing iTCs (Phase 2)
  - [ ] iTC rules for "allowed-with" other PPs (Phase 2)
+ - [ ] Threats, Assumptions, OSP, Security Objectives collection page (Phase 3)
