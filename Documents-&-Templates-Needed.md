@@ -1,9 +1,9 @@
 The purpose of this page is to track the documents that are needed for an iTC and their template completion status.
 
 # Administrator Guides
- - [ ] Admin Setup Guide (Sean - GitHub)
+ - [X] Admin Setup Guide (Sean - GitHub)
    - Setup of all tools (GitHub, AsciiDoctor, etc.) needed to run all aspects covered here
- - [ ] Admin Tools Usage
+ - [X] Admin Tools Usage
    - How to do things like publish documents, generate "final" copies
    - How to setup and use github.io for public-facing site
 
