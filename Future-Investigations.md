@@ -13,3 +13,4 @@ This is a collection of things that have been found that may be of interest for 
 - [separate numbering for forward before TOC](https://github.com/itc-wgtools/cPP-Tools/issues/6)
 - [custom admonitions to mark things to be removed from templates](https://github.com/asciidoctor/asciidoctor-extensions-lab/issues/9) and [here](https://github.com/asciidoctor/asciidoctor-extensions-lab)
 - [improve menus for iTC website (right now likely a few internal links, but mostly dead-end navigation)](http://www.tomswan.com/blog/posts/2015-07-10-menus-in-asciidoc.html)
+- Investigate using asciidoctorJ (Java implementation)
