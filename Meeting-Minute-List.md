@@ -1,6 +1,6 @@
 ## This is the repository of links to the meeting notes
 
-- [Auguest 14, 2019](https://github.com/itc-wgtools/cPP-Tools/wiki/Tools-WG-Meeting-Notes-2019-08-14)
+- [August 14, 2019](https://github.com/itc-wgtools/cPP-Tools/wiki/Tools-WG-Meeting-Notes-2019-08-14)
 - [July 31, 2019](https://github.com/itc-wgtools/cPP-Tools/wiki/Tools-WG-Meeting-Notes-2019-07-31)
 - [June 25, 2019](https://github.com/itc-wgtools/cPP-Tools/wiki/Tools-WG-Meeting-Notes-2019-06-25)
 - [June 12, 2019](https://github.com/itc-wgtools/cPP-Tools/wiki/Tools-WG-Meeting-Notes-2019-06-12)
