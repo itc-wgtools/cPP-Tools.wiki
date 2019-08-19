@@ -11,7 +11,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [X] Basic User Guide
    - For users that "live in the browser", not major editors (who are expected to work offline)
    - Will cover an overview of how this is to work (as opposed to a more traditional document management system like SharePoint)
- - [ ] Advanced User Guide
+ - [X] Advanced User Guide
    - Will cover offline tools like GitHub Desktop and local editors
  - [X] Basic Asciidoctor Format Guide
 
