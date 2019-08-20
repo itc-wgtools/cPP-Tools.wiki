@@ -29,13 +29,13 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [X] iTC Work Plan (wonder if this could be GitHub Projects instead?)
  - [X] ESR Template
  - [X] ToR Template
- - [ ] GitHub Readme template (with links to PDF, status, etc) (Phase 2)
+ - [X] GitHub Readme template (with links to PDF, status, etc) (Phase 2)
  - [X] Public Review Announcement (this is being split into the below pages instead)
    - [X] Review Process for Document Publication
    - [X] Documents for Review Page (i.e. what is currently up for review)
  - [X] Public Review Comment Template
  - [X] Vote Announcement Template
- - [ ] Template for using github.io site for publishing info (Phase 2)
+ - [X] Template for using github.io site for publishing info (Phase 2)
  - [ ] Interpretation Team Template (Phase 2)
  - [ ] Maintenance Process Template (Phase 2)
  - [ ] Interpretation Team Issue Submission Form Template (Phase 2)
