@@ -7,3 +7,4 @@ This is a collection of things that have been found that may be of interest for 
 - NIAP automation goals for reviewing ST based on PP
 - [watermarking](https://rmannibucau.metawerx.net/post/asciidoctor-pdf-watermark-except-on-title-page)
 - Investigate using asciidoctorJ (Java implementation)
+- [Integration of Linter to help with language](https://github.com/errata-ai/vale)
