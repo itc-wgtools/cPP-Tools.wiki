@@ -8,5 +8,4 @@ This is a collection of things that have been found that may be of interest for 
 - [Independent counters](https://mrhaki.blogspot.com/2016/09/awesome-asciidoctor-customize-figure.html)
 - [more table formatting](https://mrhaki.blogspot.com/2014/11/awesome-asciidoctor-table-column-and.html)
 - [watermarking](https://rmannibucau.metawerx.net/post/asciidoctor-pdf-watermark-except-on-title-page)
-- [improve menus for iTC website (right now likely a few internal links, but mostly dead-end navigation)](http://www.tomswan.com/blog/posts/2015-07-10-menus-in-asciidoc.html)
 - Investigate using asciidoctorJ (Java implementation)
