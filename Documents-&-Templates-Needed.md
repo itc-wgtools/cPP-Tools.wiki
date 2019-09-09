@@ -36,10 +36,10 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [X] Public Review Comment Template
  - [X] Vote Announcement Template
  - [X] Template for using github.io site for publishing info (Phase 2)
- - [ ] Interpretation Team Template (Phase 2)
- - [ ] Maintenance Process Template (Phase 2)
- - [ ] Interpretation Team Issue Submission Form Template (Phase 2)
- - [ ] Interpretation Team Issue Response Template (Phase 2)
+ - [ ] Interpretation Team Template (Phase 3)
+ - [ ] Maintenance Process Template (Phase 3)
+ - [ ] Interpretation Team Issue Submission Form Template (Phase 3)
+ - [ ] Interpretation Team Issue Response Template (Phase 3)
  - [X] iTC rules for "allowed-with" other PPs (Phase 2)
  - [ ] Establishing iTCs (Phase 3)
  - [ ] Threats, Assumptions, OSP, Security Objectives collection page (Phase 3)
