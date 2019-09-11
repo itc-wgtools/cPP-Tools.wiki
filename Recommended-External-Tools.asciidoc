@@ -1,0 +1,87 @@
+In addition to the tools and templates provided by the Tools WG directly, there are some functions that are still needed and can be handled by external services (again, these are chosen to be freely available).
+
+The suggestions here are likely to change over time and there may be multiple options for any one type of service (so the iTC can choose their best option).
+
+== Mailing Lists
+One of the most important things for the iTC is having a mailing list. This can't be done by someone maintaining a mail group in their email client and sending all the emails out (trust me, I've tried this). They always get out of date and people respond to an old list and the new members don't get included.
+
+It is likely that a sponsoring scheme will setup a mailing list for the iTC, but this isn't guaranteed. Also, the number of email addresses may be small, and editing it may be difficult to maintain. This can lead to wanting to setup outside mailing lists (or additional ones for specific purposes such as <<Polling/Voting>>).
+
+.Mailing List Recommendations
+[cols="1,2,2",'options=header']
+|===
+
+|Name
+|PROS
+|CONS
+
+|https://www.freelists.org/[FreeLists]
+a|* Completely free, seems to have been around for a long time
+a|(unknown at this time)
+
+|https://groups.google.com/[Google Groups]
+a|* Offers both mailing list and discussion forum views
+a|* Requires Google account
+* Can be a pain to setup if a large number of people need to be added at once
+
+|===
+
+== Calendars
+It is important to have the schedule for meetings (and if you are really into it, deadlines, etc) available to be seen. While everyone may have their meetings in their own local calendar, it is tough for someone new to the group to get this information, at least up front.
+
+Since it is highly unlikely any company will provide a way to share a live calendar from their own servers, this means relying on some external service. The following are the recommended options.
+
+.Calendar Recommendations
+[cols="1,2,2",'options=header']
+|===
+
+|Name
+|PROS
+|CONS
+
+|https://localendar.com/calendar/home[Local Calendar]
+a|* Independent service
+* Simple to use
+* Can be shared via ICS or web page
+a|* Only one calendar per account
+* Web interface a little dated
+
+|https://calendar.google.com/calendar/[Google Calendar]
+a|* Highly functional
+* Multiple calendars per account
+* Can be shared via ICS or web page
+a|* Google data collection
+* Requires Google account (which may be blocked by some organizations)
+
+|===
+
+== Polling/Voting
+One of the most frequent things that will occur within an iTC is voting on issues before the group. Some things will be able to be handled directly via GitHub, but others will require some form of external (to GitHub) method for counting votes.
+
+There are many ways to handle voting, but some recommendations are here:
+
+.Polling/Voting Recommendations
+[cols="1,2,2",'options=header']
+|===
+
+|Name
+|PROS
+|CONS
+
+|https://www.surveymonkey.com/[SurveyMonkey]
+a|* Free service is highly capable in designing surveys (lot of built-in support)
+* Well known and generally not blocked for access
+a|* Output features are limited on the free version (mainly to web access), so no easy way to download the results
+
+|https://www.google.com/forms/about/[Google Forms]
+a|* Easy to create forms (basic survey capabilities)
+* Great output capabilities as the results can be directly forwarded into a spreadsheet recording all the response information
+a|* Requires Google account to setup
+* Google forms may be blocked by some companies
+
+|Email
+a|* No external services needed
+a|* Generally requires having responses sent to multiple email addresses or having an external mailing list setup
+* Recording of voting is manual (no automated tally)
+
+|===
