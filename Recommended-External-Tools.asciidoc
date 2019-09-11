@@ -26,6 +26,29 @@ a|* Requires Google account
 
 |===
 
+== Scheduling
+At some point you will need to start scheduling calls/meetings. Managing to find the best time for everyone involved is tricky, so it is very useful to use an external service for this.
+
+.Calendar Recommendations
+[cols="1,2,2",'options=header']
+|===
+
+|Name
+|PROS
+|CONS
+
+|https://doodle.com/[Doodle]
+a|* Very easy to use
+a|(none for this purpose)
+
+|https://framadate.org/[Framadate]
+a|* Looks simple to use
+* has more survey options (beyond just scheduling)
+a|(unknown at this time)
+
+|===
+
+
 == Calendars
 It is important to have the schedule for meetings (and if you are really into it, deadlines, etc) available to be seen. While everyone may have their meetings in their own local calendar, it is tough for someone new to the group to get this information, at least up front.
 
