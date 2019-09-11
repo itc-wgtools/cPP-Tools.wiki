@@ -1,0 +1,47 @@
+The Tools WG has decided that it would be good to use consistent examples for templates (and maybe in the future guides) so it will be easier for iTCs to know what things MUST be replaced but also to provide examples. This is mainly limited to things like the iTC name, email addresses, and some people's names, but more may be added over time.
+
+To that end, here is the list of items that will be used for examples (more may be added over time).
+
+.Coffee Maker Product Type
+[cols="1,1,1",options="header"]
+|===
+|Name
+|Variable
+|Value
+
+|Long name
+|:iTC-longname:
+|Coffee Maker iTC
+
+|Short name
+|:iTC-shortname:
+|CM-iTC
+
+|URL (for work)
+|:iTC-GitHub:
+|https://github.com/coffeemaker/repository
+
+|URL (for publication)
+|:iTC-website:
+|https://coffeemaker.github.io/
+
+|iTC email address
+|:iTC-email:
+|cm-itc-mailing-list@gmail.com
+
+|iTC Chair
+|N/A
+|Johann Sebastian Bach
+
+|iTC Project Manager
+|N/A
+|Ludwig Van Beethoven
+
+|Dates
+|N/A
+|use "DATE" surrounded by <>
+
+|===
+
+== Removed references
+None at this time
