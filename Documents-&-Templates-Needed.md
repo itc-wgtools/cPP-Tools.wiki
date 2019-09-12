@@ -22,7 +22,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [X] Supporting Document Template
 
 # iTC Templates
- - [ ] Description document for all templates (quick overview guide for everything) (Phase 2)
+ - [X] Description document for all templates (quick overview guide for everything) (Phase 2)
  - [X] CC Portal Page (Fiona)
  - [X] CC Portal iTC Status table (Fiona)
  - [X] CC Portal Invitation Letter
@@ -36,8 +36,9 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [X] Public Review Comment Template
  - [X] Vote Announcement Template
  - [X] Template for using github.io site for publishing info (Phase 2)
- - [ ] Interpretation Team Template (Phase 3)
+ - [ ] Contributing.adoc file (Phase 3)
  - [ ] Maintenance Process Template (Phase 3)
+ - [ ] Interpretation Team Template (Phase 3)
  - [ ] Interpretation Team Issue Submission Form Template (Phase 3)
  - [ ] Interpretation Team Issue Response Template (Phase 3)
  - [X] iTC rules for "allowed-with" other PPs (Phase 2)
