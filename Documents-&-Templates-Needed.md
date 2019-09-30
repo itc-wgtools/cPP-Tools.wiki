@@ -45,3 +45,4 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [ ] Establishing iTCs (Phase 3)
  - [ ] Threats, Assumptions, OSP, Security Objectives collection page (Phase 3)
  - [ ] One-sheet checklist/descriptions (key points/highlights to move forward) (Phase 3)
+ - [ ] Customer Survey Template (Phase 3/4)
