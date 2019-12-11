@@ -37,7 +37,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [X] Vote Announcement Template
  - [X] Template for using github.io site for publishing info (Phase 2)
  - [ ] Contributing.adoc file (Phase 3)
- - [ ] Maintenance Process Template (Phase 3)
+ - [Y] Maintenance Process Template (Phase 3)
  - [ ] Interpretation Team Template (Phase 3)
  - [ ] Interpretation Team Issue Submission Form Template (Phase 3)
  - [ ] Interpretation Team Issue Response Template (Phase 3)
@@ -45,7 +45,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [X] iTC rules for "allowed-with" other PPs (Phase 2)
  - [ ] Establishing iTCs (Phase 3)
  - [ ] Threats, Assumptions, OSP, Security Objectives collection page (Phase 4)
- - [X] One-sheet checklist/descriptions (key points/highlights to move forward) (Phase 3)
+ - [Y] One-sheet checklist/descriptions (key points/highlights to move forward) (Phase 3)
  - [ ] Customer Survey Template (Phase 4)
  - [ ] Recommendation in iTC guidance about getting product type diagrams related to expected requirements (Phase 3)
  - [ ] Add recommendations about cPP life cycle period, things like validity period, TD inclusion, etc (Phase 4)
