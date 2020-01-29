@@ -29,6 +29,10 @@ To that end, here is the list of items that will be used for examples (more may 
 |:iTC-email:
 |cm-itc-mailing-list@gmail.com
 
+|iTC IT Name
+|:iTC-ITname:
+|CMIT
+
 |iTC Chair
 |N/A
 |Johann Sebastian Bach
