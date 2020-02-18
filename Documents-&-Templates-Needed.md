@@ -38,7 +38,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [X] Template for using github.io site for publishing info (Phase 2)
  - [ ] Contributing.adoc file (Phase 3)
  - [X] Maintenance Process Template (Phase 3)
- - [ ] Interpretation Team Template (Phase 3)
+ - [X] Interpretation Team Template (Phase 3)
  - [X] Interpretation Team Issue Submission Form Template (Phase 3)
  - [X] Interpretation Team Issue Response Template (Phase 3)
  - [X] Technical Decision web page (Phase 3)
