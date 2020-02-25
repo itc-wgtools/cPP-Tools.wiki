@@ -36,7 +36,7 @@ The purpose of this page is to track the documents that are needed for an iTC an
  - [X] Public Review Comment Template
  - [X] Vote Announcement Template
  - [X] Template for using github.io site for publishing info (Phase 2)
- - [ ] Contributing.adoc file (Phase 3)
+ - [X] Contributing.adoc file (Phase 3)
  - [X] Maintenance Process Template (Phase 3)
  - [X] Interpretation Team Template (Phase 3)
  - [X] Interpretation Team Issue Submission Form Template (Phase 3)
