@@ -8,3 +8,6 @@ This is a collection of things that have been found that may be of interest for 
 - NIAP automation goals for reviewing ST based on PP
 - Investigate using asciidoctorJ (Java implementation)
 - [Integration of Linter to help with language](https://github.com/errata-ai/vale)
+- Inter-linking between requirements in a visual manner
+- better linking among common terms (addition of indices)
+- good referencing to external documentation
