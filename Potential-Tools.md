@@ -9,6 +9,7 @@ This page is a list of potential tools that are under consideration for recommen
 - [Ditaa](http://ditaa.sourceforge.net/)
   - [JavE](http://www.jave.de/) (this makes creating ASCII art easier)
 - [Asciidocfx](https://asciidocfx.com/)
+- [Visual Studio Code](https://code.visualstudio.com/) with the Asciidoctor extension
 - [Doodle](https://doodle.com/)
 - [Causeway](http://www.causewaynow.com/)
 
