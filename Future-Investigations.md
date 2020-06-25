@@ -10,6 +10,7 @@ This is a collection of things that have been found that may be of interest for 
 
 - Investigate using asciidoctorJ (Java implementation)
 - [Integration of Linter to help with language](https://github.com/errata-ai/vale)
+  - https://docs.decidim.org/docs-authoring/en/prerequisites/
 - Inter-linking between requirements in a visual manner (mind map)
 - good referencing to external documentation
 
