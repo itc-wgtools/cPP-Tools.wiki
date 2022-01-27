@@ -1,5 +1,6 @@
 This is a collection of things that have been found that may be of interest for future investigation and updating.
 
+- [Metanorma](https://www.metanorma.org/) for producing standards documents from asciidoctor files
 - [Paragraph numbering](http://discuss.asciidoctor.org/Paragraph-numbering-td3697.html)
   - https://www.sylvaindurand.org/using-css-to-add-line-numbering/ (possible solution)
 - [AsciiDoc Output Styles](https://github.com/asciidoctor/asciidoctor-pdf/blob/master/docs/theming-guide.adoc)
