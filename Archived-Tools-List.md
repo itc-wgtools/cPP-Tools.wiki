@@ -7,3 +7,4 @@ The tools on this page have at some level been thought about and possibly extens
 | Google Docs | This has similar issues to OnlyOffice. The editing seems somewhat better, but the tracking becomes onerous over time. There have also been formatting issues reported moving documents in and out to Word.
 | Office 365 | This could work but requires subscriptions for every user who needs access, which is very expensive and seems unlikely to be funded.
 | Mermaid | Difficult to get working on Windows platform (could be useful if someone is using Linux/Mac with command line)
+| Causeway | Requires subscription and there is no funding available
