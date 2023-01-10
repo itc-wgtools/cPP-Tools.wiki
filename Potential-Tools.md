@@ -11,13 +11,9 @@ This page is a list of potential tools that are under consideration for recommen
 - [Asciidocfx](https://asciidocfx.com/)
 - [Visual Studio Code](https://code.visualstudio.com/) with the Asciidoctor extension
 - [Doodle](https://doodle.com/)
-- [Causeway](http://www.causewaynow.com/)
+- [LimeSurvey (hosted by CCUF)](https://survey.ccusersforum.org)
 
 ### Need to think about tools for these
-- Polling/Voting (since it may not be done in a meeting)
-  - [SurveyMonkey](https://www.surveymonkey.com)
-  - [Google Forms](https://www.google.com/forms/about/) - requires Google account, but dumps to spreadsheet for long term
-  - [Easypolls](https://www.easypolls.net/)
 - Calendar (to show meeting times, etc)
   - Google Calendar?
   - [Local Calendar](https://localendar.com/calendar/home)
